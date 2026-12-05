@@ -26,4 +26,4 @@
 Ready to get started? Head over to the releases page to download the latest version and binaries for your operating system:
 
 👉 **[Download from Releases](../../releases)**
-                                                
+                                                 
